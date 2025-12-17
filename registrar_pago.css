@@ -1,0 +1,339 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background: white;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(59, 130, 246, 0.1);
+  border-bottom: 3px solid #3b82f6;
+}
+
+.logo h2 {
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.menu {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.menu a {
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
+}
+
+.menu a:hover {
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.menu a:last-child {
+  color: #ef4444;
+  background: #fee2e2;
+  margin-left: 10px;
+}
+
+.menu a:last-child:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 35px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.steps::before {
+  content: "";
+  position: absolute;
+  top: 22px;
+  left: 25%;
+  right: 25%;
+  height: 2px;
+  background: #e5e7eb;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+  z-index: 2;
+}
+
+.step-number {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  color: #6b7280;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.step.active .step-number {
+  background: #5b6fe8;
+  color: white;
+}
+
+.step-title {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.step.active .step-title {
+  color: #374151;
+  font-weight: 600;
+}
+
+/* Form Sections */
+.form-section {
+  background: #f9fafb;
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.form-section h2 {
+  color: #374151;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #374151;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #5b6fe8;
+  box-shadow: 0 0 0 3px rgba(91, 111, 232, 0.15);
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #5b6fe8;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #4a5bdc;
+}
+
+.btn-success {
+  background: #10b981;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #059669;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  background: #d1d5db;
+}
+
+/* Messages */
+.message {
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.message.success {
+  background: #ecfdf5;
+  color: #065f46;
+}
+
+.message.error {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.message.warning {
+  background: #fffbeb;
+  color: #92400e;
+}
+
+/* Cliente Info */
+.cliente-info {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border-left: 4px solid #5b6fe8;
+}
+
+.cliente-info h3 {
+  color: #5b6fe8;
+  margin-bottom: 15px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+/* Membresías */
+.membresia-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.membresia-card:hover {
+  border-color: #5b6fe8;
+  background: #f0f2ff;
+}
+
+.membresia-card.selected {
+  border-color: #5b6fe8;
+  background: #eef1ff;
+}
+
+.membresia-title {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.membresia-details {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.precio-destacado {
+  font-size: 22px;
+  font-weight: 700;
+  color: #10b981;
+}
+
+/* Footer */
+footer {
+  background: white;
+  color: #6b7280;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .menu a {
+    text-align: center;
+  }
+
+  .container {
+    padding: 25px;
+  }
+}

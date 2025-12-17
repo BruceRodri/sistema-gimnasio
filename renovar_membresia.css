@@ -1,0 +1,371 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe 0%, #e0f2fe 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  background: white;
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(59, 130, 246, 0.1);
+  border-bottom: 3px solid #3b82f6;
+}
+
+.logo h2 {
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.menu {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.menu a {
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.3px;
+}
+
+.menu a:hover {
+  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.menu a:last-child {
+  color: #ef4444;
+  background: #fee2e2;
+  margin-left: 10px;
+}
+
+.menu a:last-child:hover {
+  background: #ef4444;
+  color: white;
+}
+
+/* Container */
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 40px 50px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  flex: 1;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 35px;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+h2 {
+  color: #1e293b;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* Messages */
+.message {
+  padding: 20px 24px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.message.success {
+  background: #d1fae5;
+  color: #065f46;
+  border-left: 4px solid #10b981;
+}
+
+.message.error {
+  background: #fee2e2;
+  color: #991b1b;
+  border-left: 4px solid #ef4444;
+}
+
+/* Cliente Info Card */
+.cliente-info {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  border-top: 4px solid #3b82f6;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cliente-info h2 {
+  color: #1e293b;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 15px;
+}
+
+.info-row:last-child {
+  border-bottom: none;
+}
+
+.info-row span:first-child {
+  font-weight: 600;
+  color: #64748b;
+}
+
+.info-row span:last-child {
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.info-row span:last-child strong {
+  font-weight: 700;
+}
+
+/* Membresía Actual */
+.membresia-actual {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 30px;
+  border-top: 4px solid #0ea5e9;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.membresia-actual h3 {
+  color: #1e293b;
+  margin-bottom: 18px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.membresia-actual p {
+  margin-bottom: 12px;
+  color: #475569;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.badge-activa {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-vencida {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Form Section */
+.form-section {
+  background: #f8fafc;
+  padding: 30px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.form-section h2 {
+  margin-bottom: 25px;
+}
+
+/* Membresía Options */
+.membresia-option {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  border: 2px solid #e2e8f0;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.membresia-option input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+}
+
+.membresia-option:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+.membresia-option.selected {
+  border-color: #3b82f6;
+  background: #eff6ff;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+}
+
+.membresia-title {
+  font-weight: 700;
+  color: #1e293b;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.membresia-details {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.8;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.precio {
+  color: #10b981;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* Buttons */
+.btn {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
+  letter-spacing: 0.3px;
+  margin-right: 10px;
+}
+
+.btn-primary {
+  background: #3b82f6;
+  color: white;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.25);
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.35);
+}
+
+.btn-secondary {
+  background: #f1f5f9;
+  color: #475569;
+  border: 2px solid #e2e8f0;
+}
+
+.btn-secondary:hover {
+  background: #e2e8f0;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background: #10b981;
+  color: white;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+}
+
+.btn-success:hover {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+}
+
+/* Footer */
+footer {
+  background: white;
+  color: #64748b;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 30px;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .menu a {
+    font-size: 13px;
+    padding: 10px 18px;
+  }
+
+  .container {
+    padding: 30px 25px;
+    margin: 30px 15px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .info-row {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .btn {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
